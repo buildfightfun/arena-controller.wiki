@@ -29,5 +29,9 @@ https://www.amazon.com/ALITOVE-100-240V-Converter-Transformer-5-5x2-1mm/dp/B07MX
 https://www.amazon.com/TOTOT-5-5mm-Female-Socket-Electrical/dp/B077YB75N3/
 - Power Switch
 https://www.amazon.com/RuoFeng-Button-R16-503AD-Self-locking-Latching/dp/B07L75NVWJ
+- Blue team ready indicator
+https://www.amazon.com/Meerkatt-Indicator-Clearance-Universal-Waterproof/dp/B07DHMP4WY/
+- Red team ready indicator
+https://www.amazon.com/Meerkatt-Indicator-Clearance-Universal-Waterproof/dp/B07DHMP4WY/
 
 
