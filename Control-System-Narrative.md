@@ -1,0 +1,27 @@
+# Load-in State
+- Safety/Stop switch closed position
+- Reset button pressed
+- Safety lights to green
+- Standby indicator on panel
+- Timer to preset time
+
+# Pre-Match State
+- Safety button open position
+- Safety lights alternate red/blue
+- wait for ready indicator blink
+- driver buttons blinking (MCP red/blue indicators follow)
+- when driver buttons pressed go solid, flash arena lights, and play sound fx
+- ready light blinking when both pressed
+
+# Match State
+- Safety button open position
+- Start button pressed
+- in match indicator lit
+- 3,2,1 countdown sound fx - lights blink in sync
+- Match Timer starts
+- if driver button is pressed - flash lights in other alliance color and stop timer (tapout)
+- if pause is pressed - lights go to pink - pause timer - resume on start press again (3,2,1 countdown)
+- flash white lights at 30sec left
+- if safety button is pressed  - stop timer - go to load-in - wait for reset
+- when matches stop before full time, either by tapout or early stop, keep time displayed until reset hit
+
