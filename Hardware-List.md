@@ -19,6 +19,8 @@ https://www.amazon.com/Locking-Rotary-Emergency-Button-Switch/dp/B013GCFBPC/
 WS2815 or Standard RGB
 - Raspberry Pi 3
 https://www.amazon.com/Raspberry-Pi-RASPBERRYPI3-MODB-1GB-Model-Motherboard/dp/B01N13X8V1/
+- 16gb SD Card
+https://www.amazon.com/Pack-SanDisk-Memory-SDSDUNB-016G-GN3IN-Wholesale/dp/B01IMKEMC6
 - Relays for LED
 https://www.amazon.com/JBtek-Channel-Module-Arduino-Raspberry/dp/B00KTELP3I
 - 12v to 5v USB for Rpi3
