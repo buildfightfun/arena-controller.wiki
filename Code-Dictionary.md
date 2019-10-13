@@ -15,3 +15,7 @@
 * statusInMatch
 * statusStandby
 * statusWaitForReady
+
+***
+* statusRedRGB
+* statusBlueRGB
