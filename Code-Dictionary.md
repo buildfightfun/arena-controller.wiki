@@ -1,6 +1,3 @@
-class ControllerData:
-
-
 ### Class Objects
 * StatusLED
 * PixieRGBLED
