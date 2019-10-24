@@ -21,8 +21,8 @@
 |  In-Match LED | GPIO 19 |  35  |  O | O |  36  | GPIO 16 |  Start Button LED  |
 |  Standby LED  | GPIO 26 |  37  |  O | O |  38  | GPIO 20 |  Pause Button LED  |
 |               |         |  39  |  O | O |  40  | GPIO 21 |  Reset Button LED  |
-|               |         |      |    |   |      |         |                    |
-|               |         |      |    |   |      |         |                    |
+
+
 
 ### Class Objects
 * StatusLED
