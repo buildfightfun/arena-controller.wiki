@@ -10,8 +10,8 @@
 |  Reset Button | GPIO 27 |  13  |  O | O |  14  |         |                    |
 | e-Stop Switch | GPIO 22 |  15  |  O | O |  16  | GPIO 23 |  Blue Ready Button |
 |               |         |  17  |  O | O |  18  | GPIO 24 |  Red Ready Button  |
-|               | GPIO 10 |  19  |  O | O |  20  |         |                    |
-|               | GPIO 09 |  21  |  O | O |  22  | GPIO 25 |   Blue Ready LED   |
+|Red Rdy Btn LED| GPIO 10 |  19  |  O | O |  20  |         |                    |
+|Blu Rdy Btn LED| GPIO 09 |  21  |  O | O |  22  | GPIO 25 |   Blue Ready LED   |
 |               | GPIO 11 |  23  |  O | O |  24  | GPIO 08 |                    |
 |               |         |  25  |  O | O |  26  | GPIO 17 |                    |
 |               |         |  27  |  O | O |  28  |         |                    |
