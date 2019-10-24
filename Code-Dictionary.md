@@ -11,11 +11,11 @@
 | e-Stop Switch | GPIO 22 |  15  |  O | O |  16  | GPIO 23 |  Blue Ready Button |
 |               |         |  17  |  O | O |  18  | GPIO 24 |  Red Ready Button  |
 |               | GPIO 10 |  19  |  O | O |  20  |         |                    |
-|               | GPIO 09 |  21  |  O | O |  22  | GPIO 25 |   Blue Ready LED   |
+|               | GPIO 09 |  21  |  O | O |  22  | GPIO 25 | MCP Blue Ready LED |
 |               | GPIO 11 |  23  |  O | O |  24  | GPIO 08 |                    |
 |               |         |  25  |  O | O |  26  | GPIO 17 |                    |
 |               |         |  27  |  O | O |  28  |         |                    |
-| Red Ready LED | GPIO 05 |  29  |  O | O |  30  |         |                    |
+|MCP Red Rdy LED| GPIO 05 |  29  |  O | O |  30  |         |                    |
 |   e-Stop LED  | GPIO 06 |  31  |  O | O |  32  | GPIO 12 | Wait-for-Ready LED |
 |Red Rdy Btn LED| GPIO 13 |  33  |  O | O |  34  |         |                    |
 |  In-Match LED | GPIO 19 |  35  |  O | O |  36  | GPIO 16 |  Start Button LED  |
