@@ -1,14 +1,14 @@
 ### GPIO Buttons
 |      Name         | GPIO |
 |:-----------------:|:----:|
-|   Start Button    |  17  |
-|   Pause Button    |  18  |
-|   Reset Button    |  27  |
+|   Start Button    |  17  | Pull Down
+|   Pause Button    |  18  | Pull Down
+|   Reset Button    |  27  | Pull Down
 |                   |      |
-|  e-Stop Switch    |  22  |
+|  e-Stop Switch    |  22  | Pull Down
 |                   |      |
-| Blue Ready Button |  23  |
-|  Red Ready Button |  24  |
+| Blue Ready Button |  23  | Pull Up
+|  Red Ready Button |  24  | Pull Up
 
 ### GPIO LEDs
 |      Name         | GPIO |
