@@ -1,6 +1,6 @@
 ### GPIO Buttons
 |      Name         | GPIO |  Resister  |
-|:-----------------:|:----:|            |
+|:-----------------:|:----:|:----------:|
 |   Start Button    |  17  |  Pull Down |
 |   Pause Button    |  18  |  Pull Down |
 |   Reset Button    |  27  |  Pull Down |
