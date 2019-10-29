@@ -15,19 +15,21 @@
 
 ### Load-in State
 * Required
-  * eStop Button = ON (closed)
+  * eStop Switch = ON (closed/down)
 * LEDs
-  * eStop Button LED = ON
+  * eStop Switch LED = ON
   * Reset Button LED = ON
   * Standby LED = ON
   * Safety Rope LED = ON (Green)
   * All other LEDs = OFF
 * Timer to 3min Preset
+* Input Expected
+  * eStop Switch is twisted to OFF
 * [Note] Load-In State remains until eStop switch is released and OPEN
 
 ### Pre-Match State
 * Required
-  * eStop OPEN
+  * eStop Switch = OFF (open/twisted up)
 * LEDs
   * Safety Rope LEDs alternate Red/Blue
   * Wait-for-Ready LED = ON
