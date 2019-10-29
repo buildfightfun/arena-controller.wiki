@@ -2,3 +2,10 @@
 
 Download NodeJS from Source for Arm v7
 Follow this tutorial with to add symlinks so node works with SUDO! (<--- 2hrs!) https://github.com/nodejs/help/wiki/Installation
+
+#### Node.js Related
+* Verify pigpio C Library is installed already
+  * should be installed with Buster check it via "sudo pigpiod -v"
+  * add pigpio node library via "npm install pigpio"
+* Install onoff "npm install onoff"
+* Install EasyTimer.js "npm install easytimer.js"
