@@ -1,4 +1,33 @@
-### GPIO Assignments
+### GPIO Buttons
+|      Name         | GPIO |
+|:-----------------:|:----:|
+|   Start Button    |  17  |
+|   Pause Button    |  18  |
+|   Reset Button    |  27  |
+|                   |      |
+|  e-Stop Switch    |  22  |
+|                   |      |
+| Blue Ready Button |  23  |
+|  Red Ready Button |  24  |
+
+### GPIO LEDs
+|      Name         | GPIO |
+|:-----------------:|:----:|
+| MCP Blue Rdy LED  |  25  |
+| MCP Red Ready LED |   5  |
+| Start Button LED  |  16  |
+| Pause Button LED  |  20  |
+| Reset Button LED  |  21  |
+|                   |      |
+| In-Match LED      |  19  |
+| e-Stop LED        |   6  |
+| Standby LED       |  26  |
+| Wait-For-Ready LED|  12  |
+|                   |      |
+| Blue Rdy Btn LED  |   4  |
+| Red Ready Btn LED |  13  |
+
+### GPIO Assignment Master List
 |      Name     |   GPIO  | Pin# |    |   | Pin# |   GPIO  |        Name        |
 |:-------------:|:-------:|:----:|:--:|:-:|:----:|:-------:|:------------------:|
 |               |         |  01  | [] | O |  02  |         |                    |
