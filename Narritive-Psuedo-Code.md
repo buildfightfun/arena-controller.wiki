@@ -14,7 +14,7 @@
 * Screen Defaults to Pre-Match State
 
 ### Load-in State
-* Required
+* Required Input
   * eStop Switch = ON (closed/down)
 * LEDs
   * eStop Switch LED = ON
@@ -28,7 +28,7 @@
 * [Note] Load-In State remains until eStop switch is released and OPEN
 
 ### Pre-Match State
-* Required
+* Required Input
   * eStop Switch = OFF (open/twisted up)
 * LEDs
   * Safety Rope LEDs alternate Red/Blue
@@ -40,6 +40,23 @@
   * Blue Ready Button pushed when driver ready
   * Red Ready Button pushed when driver ready
   * Start Button LED blinks when both drivers have pressed button
+
+### Match State
+* Required Input
+  * eStop Switch = OFF (open/twisted up)
+  * Start Button Pressed
+* LEDs
+  * Green Start Button LED = OFF (on for 1 sec) (prev Blinking)
+  * Yellow Pause Button LED = ON
+  * In-Match LED = ON
+* FX
+  * Sound - 3,2,1 Countdown with driver lights sync'd
+
+### Match Events
+* 30 Seconds Remaining
+  * driver lights flash white and blink slowly
+* eStop Switch engaged (stop timer, go to load-in state, Reset Button LED Flashes)
+
 
 
 
