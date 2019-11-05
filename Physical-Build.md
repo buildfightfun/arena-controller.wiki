@@ -11,3 +11,5 @@ Used aluminum C channel to make brackets to hold the top plate. Used the hardwar
 ![XLR 3 Pin](https://i.imgur.com/AS2HiqJ.png)
 ![XLR 5 Pin ](https://i.imgur.com/mgFQJh0.png)
 
+#### GPIO Assignments
+![GPIO Assignments ](https://i.imgur.com/9TN7iqg.png)
