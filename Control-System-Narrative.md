@@ -20,8 +20,9 @@
 # Pre-Match State
 - eStop OFF (led off)
  - If eStop pressed goes immediately to Load-In
+- If Start pressed go to Match state (only when wait for ready blinking)
 - Button States (meaning available or not)
-  - Start (off)
+  - Start (OFF Until BOTH Red/Blue Ready Solid/Go)
   - Pause (off)
   - Reset (ON)
   - Blue Ready (ON BLINKING)
@@ -33,16 +34,30 @@
   - In Match (off)
   - Standby (ON)
   - Wait for Ready (ON Blinking when BOTH Red/Blue Ready Solid/Go)
-- Safety Lights (ON = Alternating Red/Blue)
-- When driver buttons pressed go solid, flash arena lights, and play sound fx
-- ready light blinking when both pressed
+- Safety Lights (ON = Alternating Red/Blue until BOTH ready then White)
+- When driver buttons pressed go solid (both ready)
+  - Start (ON)
+  - Wait for Ready (ON BLINKING)
+  - Play Sound Effect (TBD)
 
 # Match State
-- Safety button open position
-- Start button pressed
-- in match indicator lit
-- 3,2,1 countdown sound fx - lights blink in sync
-- Match Timer starts
+- eStop OFF (led off)
+- Button States (meaning available or not)
+  - Start (off)
+  - Pause (ON)
+  - Reset (off)
+  - Blue Ready (ON)
+  - Red Ready (ON)
+  - eStop (off)
+- Status Indicators Lamps
+  - Blue Ready (ON)
+  - Red Ready (ON)
+  - In Match (ON)
+  - Standby (off)
+  - Wait for Ready (off)
+- Safety Lights (Blink 3 times in "sync" with sound effect)
+- Play Sound Effect (321 Fight)
+- Timer starts
 - if driver button is pressed - flash lights in other alliance color - play sound fx - and stop timer (tapout)
 - if pause is pressed - lights go to pink - pause timer - resume on start press again (3,2,1 countdown)
 - flash white lights at 30sec left
