@@ -1,11 +1,12 @@
 # Load-in State
-**- eStop Engage (LED ON)** 
+- eStop ACTIVE (LED ON)
+ - When eStop pressed again, goes to Pre-Match (LED off)
 - Button States (meaning available or not)
   - Start (off)
   - Pause (off)
   - Reset (ON)
-  - Red Ready (off)
   - Blue Ready (off)
+  - Red Ready (off)
   - eStop (ON)
 - Status Indicators Lamps
   - Blue Ready (off)
@@ -17,12 +18,23 @@
 - Timer to preset time (only on initial load of UI)
 
 # Pre-Match State
-
-- Safety button open position
-- Safety lights alternate red/blue
-- wait for ready indicator blink
-- driver buttons blinking (MCP red/blue indicators follow)
-- when driver buttons pressed go solid, flash arena lights, and play sound fx
+- eStop OFF (led off)
+ - If eStop pressed goes immediately to Load-In
+- Button States (meaning available or not)
+  - Start (off)
+  - Pause (off)
+  - Reset (ON)
+  - Blue Ready (ON BLINKING)
+  - Red Ready (ON BLINKING)
+  - eStop (ON)
+- Status Indicators Lamps
+  - Blue Ready (follow button led)
+  - Red Ready (follow button led)
+  - In Match (off)
+  - Standby (ON)
+  - Wait for Ready (ON Blinking when BOTH Red/Blue Ready Solid/Go)
+- Safety Lights (ON = Alternating Red/Blue)
+- When driver buttons pressed go solid, flash arena lights, and play sound fx
 - ready light blinking when both pressed
 
 # Match State
