@@ -55,7 +55,7 @@
   - In Match (ON)
   - Standby (off)
   - Wait for Ready (off)
-- Safety Lights (Blink 3 times in "sync" with sound effect)
+- Safety Lights (Blink 3 times in "sync" with sound effect then OFF)
 - Play Sound Effect (321 Fight)
 - Timer starts
 - if driver button is pressed - flash lights in other alliance color - play sound fx - and stop timer (tapout)
