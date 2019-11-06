@@ -1,11 +1,23 @@
 # Load-in State
-- Safety/Stop switch closed position
-- Reset button pressed
-- Safety lights to green
-- Standby indicator on panel
-- Timer to preset time
+**- eStop Engage (LED ON)** 
+- Button States (meaning available or not)
+  - Start (off)
+  - Pause (off)
+  - Reset (ON)
+  - Red Ready (off)
+  - Blue Ready (off)
+  - eStop (ON)
+- Status Indicators Lamps
+  - Blue Ready (off)
+  - Red Ready (off)
+  - In Match (off)
+  - Standby (ON)
+  - Wait for Ready (off)
+- Safety Lights (ON = GREEN)
+- Timer to preset time (only on initial load of UI)
 
 # Pre-Match State
+
 - Safety button open position
 - Safety lights alternate red/blue
 - wait for ready indicator blink
