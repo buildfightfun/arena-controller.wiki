@@ -11,6 +11,8 @@ Follow this tutorial with to add symlinks so node works with SUDO! (<--- 2hrs!) 
 * Install EasyTimer.js "npm install easytimer.js"
 * sudo apt-get install mpg123
 
-To have Electron app start at Boot
+#### to have Electron app start at Boot
+
 edit: sudo nano /etc/xdg/lxsession/LXDE-pi/autostart
+
 append: @npm start --prefix ~/arena-controller/code/main
