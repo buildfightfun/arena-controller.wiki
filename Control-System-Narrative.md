@@ -27,7 +27,7 @@
   - Reset (ON)
   - Blue Ready (ON BLINKING)
   - Red Ready (ON BLINKING)
-  - eStop (ON)
+  - eStop (off)
 - Status Indicators Lamps
   - Blue Ready (follow button led)
   - Red Ready (follow button led)
