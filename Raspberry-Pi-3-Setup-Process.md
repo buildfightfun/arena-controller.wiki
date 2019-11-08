@@ -16,3 +16,8 @@ Follow this tutorial with to add symlinks so node works with SUDO! (<--- 2hrs!) 
 edit: sudo nano /etc/xdg/lxsession/LXDE-pi/autostart
 
 append: @npm start --prefix ~/arena-controller/code/main
+### for Audio out of Aux Jack
+amixer cset numid=3 1
+
+### for Audio out of HDMI
+amixer cset numid=3 2
