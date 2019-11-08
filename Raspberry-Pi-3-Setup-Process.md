@@ -21,3 +21,6 @@ amixer cset numid=3 1
 
 ### for Audio out of HDMI
 amixer cset numid=3 2
+
+### app needed for audio
+sudo apt-get install mpg123
