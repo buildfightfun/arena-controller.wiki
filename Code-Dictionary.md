@@ -1,3 +1,12 @@
+### RGB 100% Colors
+- Red
+- Green = Safe to Enter Arena
+- Blue
+- Red + Blue = Purple
+- Red + Green = Brown
+- Blue + Green = Cyan
+- All On = White
+
 ### GPIO Buttons
 |      Name         | GPIO |  Resister  |
 |:-----------------:|:----:|:----------:|
